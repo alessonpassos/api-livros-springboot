@@ -1,4 +1,4 @@
-# api-livros-springboot
+# API de Catálogo de Livros — Java, Spring Boot e Maven
 
 API REST de **catálogo de livros** desenvolvida com Java, Spring Boot e Maven, com persistência em banco relacional (H2) via Spring Data JPA.
 
