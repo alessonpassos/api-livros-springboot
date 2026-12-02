@@ -41,7 +41,7 @@ Configuração do projeto: Maven · Java · Jar · Group `br.com.seunome` · Art
 ## 5. Como executar
 
 ```bash
-git clone https://github.com/SEU-USUARIO/api-livros-springboot.git
+git clone https://github.com/alessonpassos/api-livros-springboot.git
 cd api-livros-springboot
 ```
 
