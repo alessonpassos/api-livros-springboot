@@ -1,0 +1,29 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.properties
+
+# Banco H2 em arquivo (gerado em tempo de execução)
+data/
+*.mv.db
+*.trace.db
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated/
+.springBeans
+.sts4-cache/
+nbproject/
+*.code-workspace
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
